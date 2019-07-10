@@ -27,7 +27,7 @@
 
 ## Visualization
 ### Basic visualization
-### Visualization for Execution Paths
+### [Visualization for Execution Paths](https://github.com/cyrille-artho/modbat/wiki/Visualization-for-Execution-Paths)
 
 ## Compile your own model and replaying traces
 
