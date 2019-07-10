@@ -7,8 +7,7 @@
 
 ## Run examples
 
-## Trace
-### How to read the error trace
+## Read the error trace
 
 ## Semantics of model
 
