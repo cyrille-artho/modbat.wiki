@@ -9,6 +9,8 @@
 
 ## Read the error trace
 
+## [Tutorial](../../../tree/master/src/test/scala/modbat/tutorial)
+
 ## Semantics of model
 
 ## Preconditions, assertions and inheritance
