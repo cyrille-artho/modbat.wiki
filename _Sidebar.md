@@ -35,7 +35,7 @@
 
 ## Other test configuration options
 
-## [Troubleshooting]
+## [Troubleshooting](../Troubleshooting)
 
 ## References
 ### Semantics of basic models
