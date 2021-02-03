@@ -24,4 +24,4 @@ In this case, the local JDK is configured to be older than the one used for comp
 
 * Check the output of `scala -version`; it should match the version used by Modbat in the compilation.
 
-* Make sure the right version of Scala appears first in your PATH, or use other ways to select it as default
+* Make sure the right version of Scala appears first in your PATH, or use other ways to select it as default.
