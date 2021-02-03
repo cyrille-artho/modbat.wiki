@@ -29,13 +29,13 @@
 
 ## Visualization
 ### Basic visualization
-### [Visualization for Execution Paths](https://github.com/cyrille-artho/modbat/wiki/Visualization-for-Execution-Paths)
+### [Visualization for Execution Paths](../wiki/Visualization-for-Execution-Paths)
 
 ## Compile your own model and replaying traces
 
 ## Other test configuration options
 
-## [Troubleshooting](../Troubleshooting)
+## [Troubleshooting](../wiki/Troubleshooting)
 
 ## References
 ### Semantics of basic models
