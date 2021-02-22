@@ -32,3 +32,8 @@ Example:
                                    --dotify-path-coverage \
                                    --path-coverage-graph-mode=abstracted \
                                    modbat.examples.SimpleModel
+
+*Reference*
+1. [Visualization and Abstractions for Execution Paths in Model-Based Software
+   Testing](https://link.springer.com/chapter/10.1007/978-3-030-34968-4_26)
+
