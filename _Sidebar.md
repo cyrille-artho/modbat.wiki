@@ -30,6 +30,7 @@
 ## Visualization
 ### Basic visualization
 ### [Visualization for Execution Paths](../wiki/Visualization-for-Execution-Paths)
+### [Multi objective Search](../wiki/Multi-objective-Search)
 
 ## Compile your own model and replaying traces
 
