@@ -29,8 +29,8 @@ Example:
                                     -n=1 -s=2455cfedeadbeef \
                                     --no-redirect-out \
                                     --dotify-path-coverage \
-                                      --search="heur" \
-				    --bandit-tradeoff=2 \
+                                    --search="heur" \
+				      --bandit-tradeoff=2 \
 		                    --backtrack-t-reward=0.8 \
 	                            --self-t-reward=0.4 \
 			            --good-t-reward=0.6 \
