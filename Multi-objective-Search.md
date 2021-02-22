@@ -30,15 +30,15 @@ Example:
                                     --no-redirect-out \
                                     --dotify-path-coverage \
                                     --search="heur" \
-				                    -bandit-tradeoff=2 \
-		                            --backtrack-t-reward=0.8 \
-	                                --self-t-reward=0.4 \
-			                        --good-t-reward=0.6 \
-				                    -fail-t-reward=0.5 \
-				                    -precond-pass-reward=0.7 \
-				                    -precond-fail-reward=0.7 \
-				                    -assert-pass-reward=0.7 \
-				                    -assert-fail-reward=0.7 \
+				    --bandit-tradeoff=2 \
+		                    --backtrack-t-reward=0.8 \
+	                            --self-t-reward=0.4 \
+			            --good-t-reward=0.6 \
+				    --fail-t-reward=0.5 \
+				    --precond-pass-reward=0.7 \
+				    --precond-fail-reward=0.7 \
+				    --assert-pass-reward=0.7 \
+				    --assert-fail-reward=0.7 \
                                     modbat.examples.SimpleModel
 
 These rewards parameters can also be tuned to find the optimized settings by
